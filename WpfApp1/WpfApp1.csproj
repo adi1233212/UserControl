@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\pepole1.jpg" />
+    <None Remove="Images\pepole10.jpg" />
+    <None Remove="Images\pepole2.jpg" />
+    <None Remove="Images\pepole3.jpg" />
+    <None Remove="Images\pepole4.jpg" />
+    <None Remove="Images\pepole5.jpg" />
+    <None Remove="Images\pepole6.jpg" />
+    <None Remove="Images\pepole7.jpg" />
+    <None Remove="Images\pepole8.jpg" />
+    <None Remove="Images\pepole9.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\pepole8.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\pepole1.jpg" />
+    <Resource Include="Images\pepole10.jpg" />
+    <Resource Include="Images\pepole2.jpg" />
+    <Resource Include="Images\pepole3.jpg" />
+    <Resource Include="Images\pepole4.jpg" />
+    <Resource Include="Images\pepole5.jpg" />
+    <Resource Include="Images\pepole6.jpg" />
+    <Resource Include="Images\pepole7.jpg" />
+    <Resource Include="Images\pepole9.jpg" />
+  </ItemGroup>
+
+</Project>
